@@ -1,0 +1,258 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO tt_um_wokwi_395414987024660481
+  CLASS BLOCK ;
+  FOREIGN tt_um_wokwi_395414987024660481 ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 86.400 BY 68.040 ;
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal2 ;
+        RECT 5.160 3.560 6.360 64.480 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 81.960 3.560 83.160 64.480 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 2.880 25.860 83.520 27.060 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 2.880 56.100 83.520 57.300 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal2 ;
+        RECT 3.240 3.560 4.440 64.480 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 80.040 3.560 81.240 64.480 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 2.880 10.740 83.520 11.940 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 2.880 40.980 83.520 42.180 ;
+    END
+  END VPWR
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 1.450800 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 1.950 86.400 2.250 ;
+    END
+  END clk
+  PIN rst_n
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.180700 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 5.730 86.400 6.030 ;
+    END
+  END rst_n
+  PIN ui_in[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 9.510 86.400 9.810 ;
+    END
+  END ui_in[0]
+  PIN ui_in[1]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 13.290 86.400 13.590 ;
+    END
+  END ui_in[1]
+  PIN ui_in[2]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 17.070 86.400 17.370 ;
+    END
+  END ui_in[2]
+  PIN ui_in[3]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 20.850 86.400 21.150 ;
+    END
+  END ui_in[3]
+  PIN ui_in[4]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 24.630 86.400 24.930 ;
+    END
+  END ui_in[4]
+  PIN ui_in[5]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 28.410 86.400 28.710 ;
+    END
+  END ui_in[5]
+  PIN ui_in[6]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 32.190 86.400 32.490 ;
+    END
+  END ui_in[6]
+  PIN ui_in[7]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 35.970 86.400 36.270 ;
+    END
+  END ui_in[7]
+  PIN uo_out[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 39.750 86.400 40.050 ;
+    END
+  END uo_out[0]
+  PIN uo_out[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 43.530 86.400 43.830 ;
+    END
+  END uo_out[1]
+  PIN uo_out[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 47.310 86.400 47.610 ;
+    END
+  END uo_out[2]
+  PIN uo_out[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 51.090 86.400 51.390 ;
+    END
+  END uo_out[3]
+  PIN uo_out[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 54.870 86.400 55.170 ;
+    END
+  END uo_out[4]
+  PIN uo_out[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 58.650 86.400 58.950 ;
+    END
+  END uo_out[5]
+  PIN uo_out[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 62.430 86.400 62.730 ;
+    END
+  END uo_out[6]
+  PIN uo_out[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.299200 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 85.400 66.210 86.400 66.510 ;
+    END
+  END uo_out[7]
+  OBS
+      LAYER GatPoly ;
+        RECT 2.880 3.630 83.520 64.410 ;
+      LAYER Metal1 ;
+        RECT 2.880 3.560 83.520 64.480 ;
+      LAYER Metal2 ;
+        RECT 52.695 1.955 79.785 66.505 ;
+      LAYER Metal3 ;
+        RECT 52.655 66.000 85.190 66.460 ;
+        RECT 52.655 62.940 85.400 66.000 ;
+        RECT 52.655 62.220 85.190 62.940 ;
+        RECT 52.655 59.160 85.400 62.220 ;
+        RECT 52.655 58.440 85.190 59.160 ;
+        RECT 52.655 57.510 85.400 58.440 ;
+        RECT 83.730 55.890 85.400 57.510 ;
+        RECT 52.655 55.380 85.400 55.890 ;
+        RECT 52.655 54.660 85.190 55.380 ;
+        RECT 52.655 51.600 85.400 54.660 ;
+        RECT 52.655 50.880 85.190 51.600 ;
+        RECT 52.655 47.820 85.400 50.880 ;
+        RECT 52.655 47.100 85.190 47.820 ;
+        RECT 52.655 44.040 85.400 47.100 ;
+        RECT 52.655 43.320 85.190 44.040 ;
+        RECT 52.655 42.390 85.400 43.320 ;
+        RECT 83.730 40.770 85.400 42.390 ;
+        RECT 52.655 40.260 85.400 40.770 ;
+        RECT 52.655 39.540 85.190 40.260 ;
+        RECT 52.655 36.480 85.400 39.540 ;
+        RECT 52.655 35.760 85.190 36.480 ;
+        RECT 52.655 32.700 85.400 35.760 ;
+        RECT 52.655 31.980 85.190 32.700 ;
+        RECT 52.655 28.920 85.400 31.980 ;
+        RECT 52.655 28.200 85.190 28.920 ;
+        RECT 52.655 27.270 85.400 28.200 ;
+        RECT 83.730 25.650 85.400 27.270 ;
+        RECT 52.655 25.140 85.400 25.650 ;
+        RECT 52.655 24.420 85.190 25.140 ;
+        RECT 52.655 21.360 85.400 24.420 ;
+        RECT 52.655 20.640 85.190 21.360 ;
+        RECT 52.655 17.580 85.400 20.640 ;
+        RECT 52.655 16.860 85.190 17.580 ;
+        RECT 52.655 13.800 85.400 16.860 ;
+        RECT 52.655 13.080 85.190 13.800 ;
+        RECT 52.655 12.150 85.400 13.080 ;
+        RECT 83.730 10.530 85.400 12.150 ;
+        RECT 52.655 10.020 85.400 10.530 ;
+        RECT 52.655 9.300 85.190 10.020 ;
+        RECT 52.655 6.240 85.400 9.300 ;
+        RECT 52.655 5.520 85.190 6.240 ;
+        RECT 52.655 2.460 85.400 5.520 ;
+        RECT 52.655 2.000 85.190 2.460 ;
+  END
+END tt_um_wokwi_395414987024660481
+END LIBRARY
+
